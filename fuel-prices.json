@@ -1,120 +1,120 @@
 {
-  "_updated": "2026-11-19",
+  "_updated": "2026-11-27",
   "_sources": {
     "eu_27": "EU Oil Bulletin via fuel-prices.eu (CC BY 4.0)",
     "hr": "Government of Croatia via cijenegoriva.info (updated every 14 days)",
     "balkan": "Manual via balkan-manual.json (last edit 2026-04-21)"
   },
-  "_auto_updated": "2026-11-19T22:52:27.774Z",
+  "_auto_updated": "2026-11-27T00:16:16.059Z",
   "_notes": "Prices are national weekly averages including all taxes. Highway stations may charge 10-25% more.",
   "prices": {
+    "PL": {
+      "petrol": 1.308,
+      "diesel": 1.626
+    },
     "MT": {
       "petrol": 1.34,
       "diesel": 1.21
     },
-    "PL": {
-      "petrol": 1.352,
-      "diesel": 1.676
-    },
     "SE": {
-      "petrol": 1.408,
-      "diesel": 1.91
-    },
-    "BG": {
-      "petrol": 1.522,
-      "diesel": 1.856
+      "petrol": 1.359,
+      "diesel": 1.814
     },
     "SI": {
-      "petrol": 1.568,
-      "diesel": 1.904
+      "petrol": 1.482,
+      "diesel": 1.833
     },
-    "LU": {
-      "petrol": 1.595,
-      "diesel": 1.987
-    },
-    "AT": {
-      "petrol": 1.607,
-      "diesel": 2.035
-    },
-    "CZ": {
-      "petrol": 1.614,
-      "diesel": 1.818
-    },
-    "SK": {
-      "petrol": 1.624,
-      "diesel": 1.893
-    },
-    "ES": {
-      "petrol": 1.624,
-      "diesel": 1.837
-    },
-    "CY": {
-      "petrol": 1.625,
-      "diesel": 1.986
-    },
-    "HU": {
-      "petrol": 1.63,
-      "diesel": 1.922
-    },
-    "HR": {
-      "petrol": 1.56,
+    "BG": {
+      "petrol": 1.484,
       "diesel": 1.82
     },
-    "LV": {
-      "petrol": 1.75,
-      "diesel": 2.012
+    "HU": {
+      "petrol": 1.555,
+      "diesel": 1.86
     },
-    "EE": {
-      "petrol": 1.751,
-      "diesel": 2.045
+    "LU": {
+      "petrol": 1.559,
+      "diesel": 1.904
     },
-    "LT": {
-      "petrol": 1.764,
-      "diesel": 2.166
+    "ES": {
+      "petrol": 1.56,
+      "diesel": 1.792
+    },
+    "CZ": {
+      "petrol": 1.568,
+      "diesel": 1.775
+    },
+    "AT": {
+      "petrol": 1.57,
+      "diesel": 1.986
+    },
+    "SK": {
+      "petrol": 1.571,
+      "diesel": 1.854
+    },
+    "CY": {
+      "petrol": 1.594,
+      "diesel": 1.963
+    },
+    "HR": {
+      "petrol": 1.53,
+      "diesel": 1.79
     },
     "RO": {
-      "petrol": 1.766,
-      "diesel": 2.004
+      "petrol": 1.694,
+      "diesel": 1.964
+    },
+    "EE": {
+      "petrol": 1.709,
+      "diesel": 2.001
+    },
+    "LT": {
+      "petrol": 1.717,
+      "diesel": 2.154
+    },
+    "LV": {
+      "petrol": 1.719,
+      "diesel": 1.967
     },
     "BE": {
-      "petrol": 1.784,
-      "diesel": 2.279
+      "petrol": 1.723,
+      "diesel": 2.207
     },
     "PT": {
-      "petrol": 1.887,
-      "diesel": 2.078
+      "petrol": 1.856,
+      "diesel": 2.04
+    },
+    "GR": {
+      "petrol": 1.923,
+      "diesel": 1.995
+    },
+    "IT": {
+      "petrol": 1.942,
+      "diesel": 2.195
     },
     "IE": {
       "petrol": 1.947,
       "diesel": 2.114
     },
-    "GR": {
-      "petrol": 1.969,
-      "diesel": 2.038
-    },
-    "IT": {
-      "petrol": 1.97,
-      "diesel": 2.21
-    },
     "DE": {
-      "petrol": 2.03,
-      "diesel": 2.215
+      "petrol": 1.964,
+      "diesel": 2.125
     },
     "FR": {
-      "petrol": 2.048,
-      "diesel": 2.123
-    },
-    "NL": {
-      "petrol": 2.151,
-      "diesel": 2.294
+      "petrol": 2.002,
+      "diesel": 2.098
     },
     "FI": {
-      "petrol": 2.201,
-      "diesel": 2.564
+      "petrol": 2.006,
+      "diesel": 2.393
+    },
+    "NL": {
+      "petrol": 2.104,
+      "diesel": 2.22
     },
     "DK": {
       "petrol": 2.364,
-      "diesel": 2.368
+      "diesel": 2.341
     },
     "BA": {
       "petrol": 1.38,
@@ -170,44 +170,44 @@
     }
   },
   "hr_live": {
-    "validFrom": "19.11.2026",
+    "validFrom": "27.11.2026",
     "companies": {
       "petrol": [
         {
           "name": "AdriaOil",
-          "price": 1.56,
-          "min": 1.56,
+          "price": 1.53,
+          "min": 1.53,
           "max": 1.69,
           "top": true,
           "variant": "EUROSUPER 95"
         },
         {
           "name": "INA",
-          "price": 1.56,
-          "min": 1.56,
-          "max": 1.62,
+          "price": 1.53,
+          "min": 1.53,
+          "max": 1.59,
           "top": true,
           "variant": "EUROSUPER 95 CLASS PLUS"
         },
         {
           "name": "Lukoil",
-          "price": 1.56,
-          "min": 1.56,
-          "max": 1.62,
+          "price": 1.53,
+          "min": 1.53,
+          "max": 1.59,
           "top": true,
           "variant": "Eurosuper BS 95"
         },
         {
           "name": "Petrol",
-          "price": 1.56,
-          "min": 1.56,
-          "max": 1.62,
+          "price": 1.53,
+          "min": 1.53,
+          "max": 1.59,
           "top": true,
           "variant": "Q MAX EUROSUPER 95"
         },
         {
           "name": "Shell",
-          "price": 1.56,
+          "price": 1.53,
           "min": 1.42,
           "max": 1.69,
           "top": true,
@@ -215,9 +215,9 @@
         },
         {
           "name": "Tifon",
-          "price": 1.56,
-          "min": 1.56,
-          "max": 1.62,
+          "price": 1.53,
+          "min": 1.53,
+          "max": 1.59,
           "top": true,
           "variant": "EVO Eurosuper 95 BS"
         }
@@ -225,7 +225,7 @@
       "diesel": [
         {
           "name": "AdriaOil",
-          "price": 1.82,
+          "price": 1.79,
           "min": 1.72,
           "max": 1.89,
           "top": true,
@@ -233,31 +233,31 @@
         },
         {
           "name": "INA",
-          "price": 1.82,
-          "min": 1.82,
-          "max": 1.93,
+          "price": 1.79,
+          "min": 1.79,
+          "max": 1.9,
           "top": true,
           "variant": "EURODIZEL CLASS PLUS"
         },
         {
           "name": "Lukoil",
-          "price": 1.82,
-          "min": 1.82,
-          "max": 1.93,
+          "price": 1.79,
+          "min": 1.79,
+          "max": 1.9,
           "top": true,
           "variant": "Eurodiesel BS"
         },
         {
           "name": "Petrol",
-          "price": 1.82,
-          "min": 1.82,
-          "max": 1.93,
+          "price": 1.79,
+          "min": 1.79,
+          "max": 1.9,
           "top": true,
           "variant": "EURODIZEL AD B7"
         },
         {
           "name": "Shell",
-          "price": 1.82,
+          "price": 1.79,
           "min": 1.43,
           "max": 1.89,
           "top": true,
@@ -265,15 +265,15 @@
         },
         {
           "name": "Tifon",
-          "price": 1.82,
-          "min": 1.82,
-          "max": 1.93,
+          "price": 1.79,
+          "min": 1.79,
+          "max": 1.9,
           "top": true,
           "variant": "EVO Eurodiesel BS"
         }
       ]
     },
     "source": "cijenegoriva.info",
-    "updatedAt": "2026-11-19T22:52:27.774Z"
+    "updatedAt": "2026-11-27T00:16:16.059Z"
   }
 }
